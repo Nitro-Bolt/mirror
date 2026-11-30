@@ -29,6 +29,8 @@ jobs:
       uses: actions/setup-node@v7
       with:
         node-version: 26
+    - name: Install pnpm
+      uses: pnpm/action-setup@v4
     - name: Build
       run: |
         cd scratch-gui
