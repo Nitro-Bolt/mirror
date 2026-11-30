@@ -32,8 +32,8 @@ jobs:
     - name: Build
       run: |
         cd scratch-gui
-        npm ci
-        NODE_ENV=production ROUTING_STYLE=hash npm run build
+        pnpm i --frozen-lockfile
+        NODE_ENV=production ROUTING_STYLE=hash pnpm build
     - name: Patch
       run: python3 patch.py
     - name: Upload pages artifact
