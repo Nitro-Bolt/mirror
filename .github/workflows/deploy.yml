@@ -31,6 +31,8 @@ jobs:
         node-version: 26
     - name: Install pnpm
       uses: pnpm/action-setup@v4
+      with:
+        package_json_file: ./scratch-gui/package.json
     - name: Build
       run: |
         cd scratch-gui
