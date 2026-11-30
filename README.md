@@ -1,8 +1,8 @@
 # Mirror
 
-https://mirror.turbowarp.xyz/
+https://mirror.nitrobo.lt/
 
-These are some scripts for making mirrors of [TurboWarp](https://turbowarp.org/).
+These are some scripts for making mirrors of [NitroBolt](https://nitrobolt.org/).
 
 ## How to make your own mirror
 
