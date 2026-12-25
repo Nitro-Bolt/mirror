@@ -36,8 +36,13 @@ jobs:
     - name: Build
       run: |
         cd scratch-gui
-        pnpm i --frozen-lockfile
-        NODE_ENV=production ROUTING_STYLE=hash pnpm build
+        pnpm install --frozen-lockfile
+        export NODE_ENV=production ROUTING_STYLE=hash
+        if node -e 'process.exit(require("./package.json").scripts.webpack ? 0 : 1)'; then
+          pnpm run webpack
+        else
+          pnpm run build
+        fi
     - name: Patch
       run: python3 patch.py
     - name: Upload pages artifact
