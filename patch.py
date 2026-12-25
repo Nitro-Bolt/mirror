@@ -20,7 +20,7 @@ for path in glob.glob('scratch-gui/build/**/*.js', recursive=True):
     f.write(contents)
 
 for name in ('sw.js', 'manifest.webmanifest', 'fullscreen.html'):
-  Path('scratch-gui/build', name).unlink(missing_ok=True)
+  Path('scratch-gui/build', name).unlink()
 
 shutil.copy('scratch-gui/build/editor.html', 'scratch-gui/build/index.html')
 shutil.copy('robots.txt', 'scratch-gui/build/robots.txt')
